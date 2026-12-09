@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works | Koki Kano</title>
+  <meta name="description" content="加納功喜（Koki Kano）のこれまでの仕事。デザイン・メディア・クイズ（問題集・大会）の仕事のまとめ。">
+
+  <!-- Google Fonts から書体を読み込む（トップページと同じ） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Unbounded:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景の飾り（スクロールすると色がゆっくり変わる）と、画面上端の「どこまで読んだか」のバー。
+       どちらも飾りなので、読み上げソフトには無視させる（aria-hidden="true"） -->
+  <div class="scroll-bg" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== ヘッダー：トップページと同じ内容 ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">Koki Kano</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <ul>
+          <!-- aria-current="page" は「今いるページ」の目印。このページでは Works に付ける -->
+          <li><a href="index.html">Top</a></li>
+          <li><a href="works.html" aria-current="page">Works</a></li>
+          <li><a href="links.html">Links</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== ページの見出し（板には入れず、背景の上にそのまま置く） =====
+         page-header--plain：板の色・角の丸み・粒をなくす目印のクラス
+         下の3つの言葉は、このページの3つの章（01 Design・02 Media・03 Quiz）と同じ順番 -->
+    <section class="page-header page-header--plain">
+      <div class="container">
+        <h1 class="page-title">Works</h1>
+        <p class="page-subtitle page-subtitle--en">
+          <span>Design</span>
+          <span>Media</span>
+          <span>Quiz</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 目次：押すと、このページの中のそれぞれの章へ移動する =====
+         href="#design" の # のあとは、移動先の id（名札）と同じ文字にする -->
+    <section class="about-section works-intro">
+      <div class="container">
+        <nav class="works-index" aria-label="Works の目次">
+          <ol class="works-index-list">
+            <li>
+              <a href="#design">
+                <span class="works-index-num">01</span>
+                <span class="works-index-title">Design</span>
+                <span class="works-index-label">ロゴ・ビジュアル</span>
+                <span class="works-index-arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="#media">
+                <span class="works-index-num">02</span>
+                <span class="works-index-title">Media</span>
+                <span class="works-index-label">テレビ・雑誌・カレンダー</span>
+                <span class="works-index-arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="#quiz">
+                <span class="works-index-num">03</span>
+                <span class="works-index-title">Quiz</span>
+                <span class="works-index-label">大会・問題集</span>
+                <span class="works-index-arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== 01 Design：GMO DESIGN AWARD の入選と、ロゴの制作（ロゴの一覧は Media と同じ部品） ===== -->
+    <section class="chapter" id="design">
+      <div class="container">
+        <!-- 章の見出し：番号・英語の名前・日本語の説明 -->
+        <div class="chapter-head">
+          <p class="chapter-num" aria-hidden="true">01</p>
+          <h2 class="chapter-title">Design</h2>
+          <p class="chapter-lead">ロゴ・ビジュアルの制作</p>
+        </div>
+        <!-- ----- GMO DESIGN AWARD 2026 の入選（カオスキャンプでの活動）-----
+             粒状グラデーションの大きな板。全体が入選作品のページへのリンク。
+             ほかのメンバーの名前は載せない。最終結果（2027年2月）が出たら書き換える -->
+        <a href="https://gmo-design-award.com/works/029.html" target="_blank" rel="noopener noreferrer" class="award-card award-card--design">
+          <span class="award-label">Award ／ 東京大学カオスキャンプ</span>
+          <span class="award-name">GMO DESIGN AWARD 2026</span>
+          <span class="award-result">ビジュアル部門 入選</span>
+          <span class="award-text">AIを活用したアイドルプロジェクト「Khaotic4」で、一次審査を通過。</span>
+          <span class="award-team">Team Khaotic4</span>
+          <span class="award-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <!--
+          1つ増やすときは、<article class="activity-item"> 〜 </article> のまとまりを
+          コピーして、一番上に貼り付け、中身を書き換えてください（新しいものが上）。
+          ロゴの画像を載せたくなったら、images フォルダに画像を入れて、
+          activity-label の上あたりに
+          <img src="images/logo/ファイル名.png" alt="〇〇のロゴ">
+          を書き足します（ファイル名は半角英数字・小文字・ハイフンのみ）。
+        -->
+        <div class="activity-list">
+
+          <!-- ----- 地域クイズ最強位・新人王 ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2026</p>
+            <div class="activity-body">
+              <p class="activity-label">Logo / Banner</p>
+              <h3 class="activity-title">地域クイズ最強位・新人王 ロゴとバナー</h3>
+              <p class="activity-text">
+                地域・サークルごとに共通の問題で最強位・新人王を決めるクイズイベント。新しいロゴとバナーを制作。
+              </p>
+              <p class="more-link">
+                <a href="https://x.com/Regional_Quiz/status/2129516448251072840" target="_blank" rel="noopener noreferrer">公式 X のお知らせ <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- abcLuminance ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2025</p>
+            <div class="activity-body">
+              <p class="activity-label">Logo</p>
+              <h3 class="activity-title">abcLuminance 大会ロゴ</h3>
+              <p class="activity-text">
+                2027年2月14日、葛西区民館で開かれる短文基本の大会。大学4年以下・22歳以下の若い世代が対象。大会ロゴを制作。
+              </p>
+              <p class="more-link">
+                <a href="https://x.com/abc_Luminance/status/2005894290531340442" target="_blank" rel="noopener noreferrer">大会公式 X のお知らせ <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 Media：メディアの仕事（section-band：白っぽい帯を重ねて、前後の章と塗り分ける） ===== -->
+    <section class="chapter section-band" id="media">
+      <div class="container">
+        <!-- 章の見出し：番号・英語の名前・日本語の説明 -->
+        <div class="chapter-head">
+          <p class="chapter-num" aria-hidden="true">02</p>
+          <h2 class="chapter-title">Media</h2>
+          <p class="chapter-lead">テレビ・雑誌などへの出演と作問</p>
+        </div>
+        <!--
+          1つ増やすときは、<article class="activity-item"> 〜 </article> のまとまりを
+          コピーして、一番上に貼り付け、中身を書き換えてください（新しいものが上）。activity-label（小さな種類ラベル）の例：
+            Appearance … 出演 / Question Writing … 作問 / Interview … 雑誌などのインタビュー
+        -->
+        <div class="activity-list">
+
+          <!-- ----- すーぱーのびしろたいむ（ABEMA） ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2026</p>
+            <div class="activity-body">
+              <p class="activity-label">Appearance</p>
+              <h3 class="activity-title">ABEMA「すーぱーのびしろたいむ by 今日、好きになりました。」に出演</h3>
+              <p class="activity-text">
+                #40「たまきがクイズ王を目指す！」に、東京大学クイズ研究会（TQC）として出演。2026年1月28日 配信。
+              </p>
+              <p class="more-link">
+                <a href="https://abema.tv/video/episode/90-2031_s1_p140" target="_blank" rel="noopener noreferrer">ABEMA で見る <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- シモリュウの5W1H（あいテレビ） ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2025</p>
+            <div class="activity-body">
+              <p class="activity-label">Appearance</p>
+              <h3 class="activity-title">あいテレビ「シモリュウの5W1H」に出演</h3>
+              <p class="activity-text">
+                第30話「目指せ！芸人クイズ王！」で、TQC のメンバーとしてシモリュウさんとクイズ対決。2025年12月14日 放送。
+              </p>
+              <p class="more-link">
+                <a href="https://x.com/shimoryuno5W1H/status/2000014514692182164" target="_blank" rel="noopener noreferrer">番組公式 X のお知らせ <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- ちゃぐりん（雑誌・1年間の連載） ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2025–26</p>
+            <div class="activity-body">
+              <p class="activity-label">Appearance / Question Writing</p>
+              <h3 class="activity-title">JA の子ども向け雑誌「ちゃぐりん」に出演・作問</h3>
+              <p class="activity-text">
+                家の光協会の月刊誌。2025年8月号〜2026年7月号の1年間、出演・作問を担当。
+              </p>
+              <p class="more-link">
+                <a href="https://www.ienohikari.net/press/chagurin" target="_blank" rel="noopener noreferrer">家の光協会「ちゃぐりん」のページ <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- 日めくりカレンダー「脳力UP！365問」 ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2025–</p>
+            <div class="activity-body">
+              <p class="activity-label">Question Writing</p>
+              <h3 class="activity-title">日めくりカレンダー「脳力UP！365問」で作問</h3>
+              <p class="activity-text">
+                TQC が制作・監修する、1日1問の日めくりカレンダー。2025年版から作問を担当。
+              </p>
+              <p class="more-link">
+                <a href="https://www.fcca.jp/?pid=193223172" target="_blank" rel="noopener noreferrer">2027年版の商品ページ <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- 東大王（TBS） ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2024</p>
+            <div class="activity-body">
+              <p class="activity-label">Question Writing</p>
+              <h3 class="activity-title">TBS「東大王」で作問</h3>
+              <p class="activity-text">
+                東京六大学のクイズ研究会が東大王に出題するスペシャル回で、TQC として作問。2024年7月17日 放送。
+              </p>
+              <p class="more-link">
+                <a href="https://topics.tbs.co.jp/article/detail/?id=20557" target="_blank" rel="noopener noreferrer">TBS の番組紹介 <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- ----- kodomoe（雑誌） ----- -->
+          <article class="activity-item">
+            <p class="activity-year">2024</p>
+            <div class="activity-body">
+              <p class="activity-label">Interview / Question Writing</p>
+              <h3 class="activity-title">子育て雑誌「kodomoe」でインタビューと作問</h3>
+              <p class="activity-text">
+                2024年8月号の企画「東大式！算数と国語の力が伸びるパズル」で、オリジナル問題を作問。小学校入学前後の勉強についてのインタビューも。
+              </p>
+              <p class="more-link">
+                <a href="https://kodomoe.net/childcare/76458/" target="_blank" rel="noopener noreferrer">kodomoe web の記事 <span aria-hidden="true">&#8599;</span></a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 Quiz：クイズの活動（大会 Events と問題集 Books の2つ） ===== -->
+    <section class="chapter chapter--lead-in" id="quiz">
+      <div class="container">
+        <!-- 章の見出し：番号・英語の名前・日本語の説明 -->
+        <div class="chapter-head">
+          <p class="chapter-num" aria-hidden="true">03</p>
+          <h2 class="chapter-title">Quiz</h2>
+          <p class="chapter-lead">大会の作問・スタッフと、問題集</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== クイズ大会での作問・スタッフ（Quiz の章の見出しのすぐ下） ===== -->
+    <section class="about-section works-events">
+      <div class="container">
+        <h3 class="section-title">Events</h3>
+        <p class="section-lead">大会の作問・スタッフ</p>
+
+        <!-- ----- コアスタッフとして関わった大会（箱にはせず、線で区切った大きな行で目立たせる） -----
+             1つ増やすときは、<article class="event-card"> 〜 </article> をコピーして書き換えます。
+             公式サイトがない大会は、<p class="more-link"> 〜 </p> の部分を消します。 -->
+        <p class="event-group-label">Core Staff</p>
+        <div class="event-card-list">
+
+          <!-- abcGrats 2nd -->
+          <article class="event-card">
+            <p class="event-card-meta"><span class="event-card-date">2026.03.09</span><span>東部フレンドホール</span></p>
+            <h4 class="event-card-name">abcGrats 2nd</h4>
+            <p class="event-card-text">
+              TQC 41期有志で主催した、大規模クイズ大会。
+            </p>
+            <ul class="event-roles">
+              <li>作問</li>
+              <li>司会</li>
+            </ul>
+            <p class="more-link">
+              <a href="https://sites.google.com/view/abcgrats/home" target="_blank" rel="noopener noreferrer">公式サイト <span aria-hidden="true">&#8599;</span></a>
+            </p>
+          </article>
+
+          <!-- abcGrats（第1回。大会名に「1st」は付かない） -->
+          <article class="event-card">
+            <p class="event-card-meta"><span class="event-card-date">2024.04.27</span><span>葛西区民館</span></p>
+            <h4 class="event-card-name">abcGrats</h4>
+            <p class="event-card-text">
+              TQC 41期有志で主催したシリーズ第1回。
+            </p>
+            <ul class="event-roles">
+              <li>作問</li>
+              <li>写真撮影</li>
+            </ul>
+            <p class="more-link">
+              <a href="https://v2.quiz-schedule.info/tournaments/2929" target="_blank" rel="noopener noreferrer">大会情報 <span aria-hidden="true">&#8599;</span></a>
+            </p>
+          </article>
+
+          <!-- Up To Our Love -->
+          <article class="event-card">
+            <p class="event-card-meta"><span class="event-card-date">2024.11.04</span><span>小松川区民館</span></p>
+            <h4 class="event-card-name">Up To Our Love</h4>
+            <p class="event-card-text">
+              東京大学（当時）3年の有志で主催したクイズ大会。
+            </p>
+            <ul class="event-roles">
+              <li>作問</li>
+            </ul>
+            <p class="more-link">
+              <a href="https://note.com/utol_quiz/n/n085df42f6404" target="_blank" rel="noopener noreferrer">大会概要 <span aria-hidden="true">&#8599;</span></a>
+            </p>
+          </article>
+
+        </div>
+
+        <!-- ----- 当日スタッフとして関わった大会（小さめの一覧で控えめに） -----
+             大会を1つ増やすときは、<li class="event-item"> 〜 </li> のまとまりをコピーして書き換えます。
+             担当が複数あるときは、<li>作問</li><li>司会</li> のように <li> を並べます。
+             大会名は公式サイトへのリンク（公式サイトがなければ <a 〜> を <span class="event-name"> 〜 </span> にします）。 -->
+        <p class="event-group-label">Day Staff<span>当日スタッフとして</span></p>
+        <ul class="event-list">
+          <li class="event-item">
+            <a href="https://sites.google.com/view/abctheninth/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer" class="event-name">ABC the ninth <span aria-hidden="true">&#8599;</span></a>
+            <ul class="event-roles">
+              <li>写真撮影</li>
+            </ul>
+          </li>
+          <li class="event-item">
+            <a href="https://sites.google.com/view/pointers-quiz" target="_blank" rel="noopener noreferrer" class="event-name">Pointers <span aria-hidden="true">&#8599;</span></a>
+            <ul class="event-roles">
+              <li>司会</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 問題集（section-band：白っぽい帯を重ねて、Events と塗り分ける） ===== -->
+    <section class="about-section works-section section-band">
+
+      <div class="container">
+        <h3 class="section-title">Books</h3>
+        <p class="section-lead">自作のクイズ問題集を頒布しています。作問・スタッフで参加した記録集も。</p>
+
+        <!--
+          問題集を1つ増やすときは、<li class="work"> 〜 </li> のまとまりを
+          丸ごとコピーして、一番上に貼り付け、中身を書き換えてください。
+          （新しいものが上に来るように並べます）
+          自分のショップの本は上のまとまり、作問で参加した本は下のまとまりに入れます。
+        -->
+
+        <!-- ----- 自分のショップ「加納のクイズ市」で頒布している問題集 ----- -->
+        <p class="event-group-label">Self-Published<span>加納のクイズ市で頒布</span></p>
+        <ul class="works-list">
+
+          <!-- ----- 問題集：abc-factory ----- -->
+          <li class="work">
+            <a href="https://qkanoya.booth.pm/items/6660732" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2025 <br>企画の記録集</p>
+              <div class="work-body">
+                <h4 class="work-title">abc-factory</h4>
+                <p class="work-text">TQC で3人で開いた abc 対策企画の記録集。350部を超える売上。</p>
+              </div>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：バチンキーたまりまくり ----- -->
+          <li class="work">
+            <a href="https://qkanoya.booth.pm/items/5887152" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">企画の記録集</p>
+              <div class="work-body">
+                <h4 class="work-title work-title--ja">バチンキーたまりまくり</h4>
+                <p class="work-text">TQC で開いた企画の記録集。ペーパー・早押しの問題に、自作問題を追加。</p>
+              </div>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：ポケ問マスター決定戦 ----- -->
+          <li class="work">
+            <a href="https://qkanoya.booth.pm/items/5617214" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2024 <br>ポケモン問題集</p>
+              <div class="work-body">
+                <h4 class="work-title work-title--ja">TQC ポケ問マスター決定戦</h4>
+                <p class="work-text">ポケモンに関するクイズ問題集。</p>
+              </div>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <!-- ----- 作問・スタッフで参加した企画・大会の記録集（ほかの人のショップで頒布。新しいものが上） ----- -->
+        <p class="event-group-label works-group-label">Contributed<span>作問・スタッフで参加した記録集</span></p>
+        <!-- works-list--compact：説明文を出さず、1冊1行の控えめな一覧にする（自分の3冊より小さく見せる） -->
+        <ul class="works-list works-list--compact">
+
+          <!-- ----- 問題集：abcGrats 2nd ----- -->
+          <li class="work">
+            <a href="https://iscariot-yuda.booth.pm/items/8066499" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2026 <br>クイズ大会</p>
+              <div class="work-body">
+                <h4 class="work-title">abcGrats 2nd</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：abcGrats 2nd 公式記録集。主催メンバーとして作問・司会。 -->
+              </div>
+              <ul class="work-tags">
+                <li>作問</li>
+                <li>司会</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：心血 ----- -->
+          <li class="work">
+            <a href="https://iscariot-yuda.booth.pm/items/8284577" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2026 <br>TQC 企画</p>
+              <div class="work-body">
+                <h4 class="work-title work-title--ja">心血</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：TQC 企画の記録集。40〜42期の有志の問題を、暁王戦・翠帝戦の傾向を意識して出題。 -->
+              </div>
+              <ul class="work-tags">
+                <li>作問</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：600 ----- -->
+          <li class="work">
+            <a href="https://hiyayakko-qui.booth.pm/items/7351016" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2025 <br>TQC 企画</p>
+              <div class="work-body">
+                <h4 class="work-title">600</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：TQC 企画の公式記録集。本戦の問題と没問。企画者の一人として編纂も担当。 -->
+              </div>
+              <ul class="work-tags">
+                <li>企画</li>
+                <li>編纂</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：真剣師たち ----- -->
+          <li class="work">
+            <a href="https://iscariot-yuda.booth.pm/items/7136758" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2025 <br>TQC 企画</p>
+              <div class="work-body">
+                <h4 class="work-title work-title--ja">真剣師たち</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：TQC 企画の記録集。40・41期の有志の問題を、暁王戦・翠帝戦の傾向を意識して出題。 -->
+              </div>
+              <ul class="work-tags">
+                <li>作問</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：第33回早押しチャンピオンシップ ----- -->
+          <li class="work">
+            <a href="https://iscariot-yuda.booth.pm/items/7352031" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2024 <br>TQC 企画</p>
+              <div class="work-body">
+                <h4 class="work-title work-title--ja">第33回早押しチャンピオンシップ</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：TQC の3年生世代が毎年開く大型企画「早チャン」。41期主催の第33回 公式記録集。スタッフとして作問。 -->
+              </div>
+              <ul class="work-tags">
+                <li>作問</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <!-- ----- 問題集：abcGrats（第1回） ----- -->
+          <li class="work">
+            <a href="https://iscariot-yuda.booth.pm/items/5759269" target="_blank" rel="noopener noreferrer" class="work-link">
+              <p class="work-meta">2024 <br>クイズ大会</p>
+              <div class="work-body">
+                <h4 class="work-title">abcGrats</h4>
+                <!-- 説明（いまは表示していない。戻すときは <p class="work-text"> 〜 </p> で囲む）：abcGrats 公式記録集。優勝者の手記つき。主催メンバーとして作問・写真撮影。 -->
+              </div>
+              <ul class="work-tags">
+                <li>作問</li>
+                <li>写真撮影</li>
+              </ul>
+              <span class="work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <p class="more-link works-more">
+          <a href="https://qkanoya.booth.pm/" target="_blank" rel="noopener noreferrer">BOOTH「加納のクイズ市」を見る <span aria-hidden="true">&#8599;</span></a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== フッター：トップページと同じ内容 ===== -->
+  <footer class="site-footer">
+    <!-- フッターいっぱいの大きな名前（飾り） -->
+    <p class="footer-mark" aria-hidden="true">Koki Kano</p>
+    <div class="container">
+      <p>&copy; 2026 Koki Kano</p>
+    </div>
+  </footer>
+
+</body>
+</html>

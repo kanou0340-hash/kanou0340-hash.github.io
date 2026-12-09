@@ -1,0 +1,2 @@
+# Mac が自動で作るファイルは GitHub に送らない
+.DS_Store

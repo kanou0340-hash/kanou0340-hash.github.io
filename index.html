@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コード：日本語が文字化けしないように UTF-8 を指定 -->
+  <meta charset="UTF-8">
+  <!-- スマホで見たときに画面幅に合わせて表示する設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ブラウザのタブに表示されるタイトル -->
+  <title>Koki Kano | 加納功喜</title>
+  <!-- 検索結果などに表示される説明文 -->
+  <meta name="description" content="加納功喜（Koki Kano）の個人サイト。プロフィールと日々の記録、クイズ・メディア・デザインの仕事をまとめています。">
+
+  <!-- Google Fonts から書体を読み込む（Unbounded：英語の大見出し / Montserrat：英語の小さなラベル / Zen Kaku Gothic New：日本語） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Unbounded:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+
+  <!-- 見た目（デザイン）は style.css に書いて、ここで読み込む -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- class="home" は「トップページ」の目印。開いたときの演出をトップだけに出すために使う -->
+<body class="home">
+
+  <!-- 背景の飾り（スクロールすると色がゆっくり変わる）と、画面上端の「どこまで読んだか」のバー。
+       どちらも飾りなので、読み上げソフトには無視させる（aria-hidden="true"） -->
+  <div class="scroll-bg" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 開いたときに一瞬だけ出て、上へ抜けていく幕（トップページだけ）。
+       クリックの邪魔はしない作りなので、出ているあいだもページは操作できる -->
+  <div class="intro-curtain" aria-hidden="true">
+    <!-- 1文字ずつ順番に出すため、文字ごとに <span> で包んでいる。--i は「何文字目か」の番号 -->
+    <span class="intro-curtain-text">
+      <span style="--i: 0">K</span><span style="--i: 1">o</span><span style="--i: 2">k</span><span style="--i: 3">i</span>
+      <span style="--i: 4">K</span><span style="--i: 5">a</span><span style="--i: 6">n</span><span style="--i: 7">o</span>
+    </span>
+  </div>
+
+  <!-- ===== ヘッダー：サイト名とメニュー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">Koki Kano</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <ul>
+          <!-- aria-current="page" は「今いるページ」の目印 -->
+          <li><a href="index.html" aria-current="page">Top</a></li>
+          <li><a href="works.html">Works</a></li>
+          <li><a href="links.html">Links</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== ヒーロー：最初に目に入る名前（板には入れず、背景の上にそのまま置く） ===== -->
+    <section class="hero">
+
+      <div class="container hero-content">
+        <!-- 英字の名前と、その下に漢字の名前 -->
+        <div class="hero-name">
+          <!-- 1行ずつ下から出てくるように、行ごとに <span> で包んでいる（広い画面では1行、スマホでは2行） -->
+          <h1 class="hero-title">
+            <span class="line"><span>Koki</span></span>
+            <span class="line"><span>Kano</span></span>
+          </h1>
+          <p class="hero-name-ja">加納功喜</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== プロフィール（写真の丸と経歴の文章。名前はページの一番上にあるので、ここには書かない） ===== -->
+    <section class="about-section" id="profile">
+      <div class="container">
+        <!-- 左に見出しと写真、右に文章（スマホでは縦に積む） -->
+        <div class="split">
+          <div class="split-head">
+            <h2 class="section-title">Profile</h2>
+          <!--
+            写真の代わりの丸い枠です。
+            写真を使うときは、images フォルダに画像を入れて、下の div を
+            <img src="images/profile.jpg" alt="加納功喜の写真" class="profile-photo">
+            に置き換えてください。
+          -->
+          <div class="profile-photo" aria-hidden="true"></div>
+          </div>
+
+          <div class="split-body profile-body">
+            <!-- 経歴は文章で書いています。段落を分けたいときは <p> 〜 </p> を増やします -->
+            <p>
+              愛知県出身。東京大学理科二類→文学部美術史学専修（休学中）
+            </p>
+            <p>
+              東京大学クイズ研究会（TQC）に所属し、クイズ問題集を販売したり、大会やテレビ番組で作問・司会をしたりしています。2026年からは<a href="https://khaoscamp.org/" target="_blank" rel="noopener noreferrer" class="text-link">東京大学カオスキャンプ</a>の2期生としても活動。
+            </p>
+
+            <!-- マイブームやこれからのこと。<dt> が見出し（英語のラベル＋日本語）、<dd> が中身。
+                 1つ増やすときは <div class="profile-fact"> 〜 </div> をコピーして書き換えます -->
+            <dl class="profile-facts">
+              <div class="profile-fact">
+                <dt><span>My Boom</span>マイブーム</dt>
+                <dd>喫茶店巡り・フットサル・読書</dd>
+              </div>
+              <div class="profile-fact">
+                <dt><span>Next</span>これから</dt>
+                <dd>デザインと映像制作を勉強中</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 日々の記録（もとの Log ページ）。学んだことや、日々のこと ===== -->
+    <section class="about-section" id="notes">
+      <div class="container">
+        <!-- 左に見出し、右に記録（Profile と同じ2列） -->
+        <div class="split">
+          <div class="split-head">
+            <h2 class="section-title">Notes</h2>
+            <p class="section-lead">日々のこと・学んだこと</p>
+          </div>
+
+          <div class="split-body">
+        <!--
+          記録を1つ増やすときは、下の「ひな形」をコピーして、一番上（log-list のすぐ下）に貼り付け、
+          中身を書き換えてください（新しい記録が上に来るように並べます）。
+
+          ひな形：
+          <article class="log-entry">
+            <div class="log-head">
+              <time class="log-date" datetime="2026-12-31">2026.12.31</time>
+              <p class="log-category">Diary</p>
+            </div>
+            <div class="log-body">
+              <h3 class="log-title">記録のタイトル</h3>
+              <p>ここに本文を書きます。段落を分けたいときは、p のまとまりをもう1つ足します。</p>
+            </div>
+          </article>
+
+          日付は2か所あります：
+          ・datetime="2026-12-31" … コンピューター向け（年-月-日 の形で書く）
+          ・2026.12.31          … 画面に表示される文字
+          log-category（小さな種類ラベル）の例：Web / Study / Diary / Quiz
+        -->
+        <div class="log-list">
+
+          <!-- ----- 記録 ----- -->
+          <article class="log-entry">
+            <div class="log-head">
+              <time class="log-date" datetime="2026-12-07">2026.12.07</time>
+              <p class="log-category">Web</p>
+            </div>
+            <div class="log-body">
+              <h3 class="log-title">個人サイトを作り始めた</h3>
+              <p>HTML と CSS だけで、自己紹介とポートフォリオを兼ねたサイトを作り始めました。いまはトップ・Works・Links の3ページ構成です。</p>
+              <p>お手本にしたサイトの雰囲気を、CSS のグラデーションとアニメーションで再現してみました。</p>
+            </div>
+          </article>
+
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 各ページへの案内（暗い背景のセクション） ===== -->
+    <section class="section-dark">
+
+      <div class="container">
+        <h2 class="section-title">Contents</h2>
+
+        <ul class="card-list">
+          <li class="card">
+            <a href="works.html">
+              <h3 class="card-title">Works</h3>
+              <p class="card-label">これまでの仕事</p>
+              <p class="card-text">クイズ・メディア・デザインの仕事と受賞。</p>
+            </a>
+          </li>
+          <li class="card">
+            <a href="links.html">
+              <h3 class="card-title">Links</h3>
+              <p class="card-label">リンク集</p>
+              <p class="card-text">SNS・BOOTH へのリンク。</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== フッター：ページの一番下 ===== -->
+  <footer class="site-footer">
+    <!-- フッターいっぱいの大きな名前（飾り） -->
+    <p class="footer-mark" aria-hidden="true">Koki Kano</p>
+    <div class="container">
+      <p>&copy; 2026 Koki Kano</p>
+    </div>
+  </footer>
+
+</body>
+</html>
