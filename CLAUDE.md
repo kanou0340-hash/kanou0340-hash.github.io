@@ -52,7 +52,12 @@
 - 持ち主はプログラミング初心者。HTML/CSS を学びながらサイトを育てていく。
 - **フレームワーク・ビルドツール・JavaScript ライブラリは使わない**。素の HTML と CSS だけで作る。
   （JavaScript が必要になったら、使う前に理由を説明して確認をとる）
-- 最終的に **GitHub Pages** で公開する。
+- **GitHub Pages で公開済み**（2026-12-09）：https://kanou0340-hash.github.io/
+  - リポジトリ：https://github.com/kanou0340-hash/kanou0340-hash.github.io （公開。ブランチ `main` の一番上のフォルダがそのままサイトになる）
+  - 直したら `git add` → `git commit` → `git push` で送る。1〜2分でサイトに反映される
+  - GitHub の操作は gh（GitHub CLI）。`~/.local/bin/gh` に入れてあり、PATH には入っていないのでフルパスで呼ぶ
+  - コミットのメールアドレスは GitHub の noreply アドレスにしてある（本人のメールアドレスを公開しないため）
+  - CLAUDE.md もリポジトリに置いている（本人の判断）。公開されて誰でも読めるので、他人の名前・連絡先などは書かない
 
 ## ページ構成
 | ページ | ファイル | 状態 |
