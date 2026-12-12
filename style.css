@@ -1355,27 +1355,14 @@ html {
   color: var(--color-text-sub);
 }
 
-/* 担当：枠で囲まず、「作問・司会」のように文字だけで */
+/* 担当：右上に置く（文字の見た目は下の「担当（作問・司会など）」で共通） */
 .event-card .event-roles {
   grid-area: roles;
   justify-self: end;
   align-self: start;
-  gap: 0;
-  padding-top: 10px;
-}
-
-.event-card .event-roles li {
-  padding: 0;
-  border: none;
-  border-radius: 0;
-  font-family: var(--font-label);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-}
-
-.event-card .event-roles li + li::before {
-  content: "・";
+  justify-content: flex-end;         /* 右にそろえる */
+  text-align: right;
+  margin-top: 6px;
 }
 
 .event-card .more-link {
@@ -1414,7 +1401,9 @@ html {
   }
 
   .event-card .event-roles {
-    padding-top: 4px;
+    justify-content: flex-start;     /* スマホでは左にそろえる */
+    text-align: left;
+    margin-top: 4px;
   }
 }
 
@@ -1456,26 +1445,54 @@ a.event-name span {
   font-size: 0.8em;
 }
 
-.event-item .event-roles li {
-  padding: 2px 14px;
-  font-size: 12px;
-  border-color: var(--color-text-sub);
-  color: var(--color-text-sub);
+/* 当日スタッフの担当：大会名の横に並ぶので、「ROLE」のラベルは付けず、少し小さめに */
+.event-item .event-roles::before {
+  content: none;
 }
 
-/* 担当（作問・司会など）：細い線で囲んだタグ */
+.event-item .event-roles li {
+  font-size: 14px;
+}
+
+/* 担当（作問・司会など）：枠では囲まず、文字だけで少し目立たせる。
+   ・上に小さな「ROLE」のラベル
+   ・文字は濃い色・太字
+   ・下にグラデーションの線（メニューの下線と同じ色） */
 .event-roles {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: baseline;
+  padding-bottom: 6px;
+  background-image: var(--gradient);
+  background-repeat: no-repeat;
+  background-position: 0 100%;       /* 下のふちに */
+  background-size: 100% 2px;         /* 横いっぱい・高さ 2px の線 */
+}
+
+/* 「ROLE」のラベル（flex-basis: 100% で1行まるごと使い、担当の文字を次の行に送る）。
+   / "" で、読み上げソフトには読ませない */
+.event-roles::before {
+  content: "Role" / "";
+  flex-basis: 100%;
+  margin-bottom: 4px;
+  font-family: var(--font-label);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-sub);
 }
 
 .event-roles li {
-  padding: 4px 18px;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
-  border: 1.5px solid var(--color-text);
-  border-radius: 999px;
+  letter-spacing: 0.06em;
+  color: var(--color-text);
+}
+
+/* 担当が2つ以上のときは「作問・司会」のように「・」でつなぐ */
+.event-roles li + li::before {
+  content: "・";
 }
 
 
