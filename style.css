@@ -90,6 +90,7 @@ body {
   color: var(--color-text);
   font-family: var(--font-ja);
   font-size: 15px;
+  font-variant-emoji: text;          /* ↗ などの記号を、絵文字ではなく文字として表示する（対応ブラウザだけ） */
   line-height: 1.75;                 /* 行間（広すぎると間延びして見えるので、少し詰めた） */
   letter-spacing: 0.02em;
 
@@ -451,7 +452,7 @@ html {
 
 /* 右上の矢印。マウスを乗せると右上へ飛び出す */
 .card a::after {
-  content: "\2197" / "";             /* ↗ の文字。うしろの / "" で、読み上げソフトには読ませない */
+  content: "\2197\FE0E" / "";        /* ↗ の文字（\FE0E で絵文字にしない）。うしろの / "" で、読み上げソフトには読ませない */
   position: absolute;
   top: 36px;
   right: 24px;
