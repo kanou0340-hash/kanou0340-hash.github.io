@@ -55,6 +55,7 @@
 - **GitHub Pages で公開済み**（2026-12-09）：https://kanou0340-hash.github.io/
   - リポジトリ：https://github.com/kanou0340-hash/kanou0340-hash.github.io （公開。ブランチ `main` の一番上のフォルダがそのままサイトになる）
   - 直したら `git add` → `git commit` → `git push` で送る。1〜2分でサイトに反映される
+  - **style.css を直したら、3ページの `<link rel="stylesheet" href="style.css?v=…">` の数字（日付）を変える**。GitHub Pages は CSS を10分ほど端末に保存させるので、変えないとスマホで古い見た目が残る
   - GitHub の操作は gh（GitHub CLI）。`~/.local/bin/gh` に入れてあり、PATH には入っていないのでフルパスで呼ぶ
   - コミットのメールアドレスは GitHub の noreply アドレスにしてある（本人のメールアドレスを公開しないため）
   - CLAUDE.md もリポジトリに置いている（本人の判断）。公開されて誰でも読めるので、他人の名前・連絡先などは書かない
