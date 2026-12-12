@@ -1614,8 +1614,25 @@ a.event-name span {
 
 /* ---------- 17. スマホ向けの調整（画面幅 600px 以下） ---------- */
 @media (max-width: 600px) {
+  /* 左右の余白だけを狭くする（上下は変えない）。
+     padding: 0 16px; と書くと上下も 0 になり、ヘッダーが極端に細くなっていた */
   .container {
-    padding: 0 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* ヘッダー：上下の余白を少し詰め、メニューの文字を少し大きくして押しやすくする */
+  .header-inner {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .site-nav ul {
+    gap: 8px 16px;                   /* 細い画面（320px）でもロゴと1行に収まるように */
+  }
+
+  .site-nav a {
+    font-size: 12px;
   }
 
   /* 粒状グラデーションの板は、左右のすき間と角の丸みを小さく */
