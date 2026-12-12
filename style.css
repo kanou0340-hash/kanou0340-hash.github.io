@@ -291,11 +291,11 @@ html {
   line-height: 0.9;
   letter-spacing: -0.04em;
   text-transform: uppercase;
-  white-space: nowrap;               /* 「KOKI KANOE」を途中で折り返さない */
+  white-space: nowrap;               /* 「KOKI KANO」を途中で折り返さない */
 }
 
 /* 名前の1行ずつ。はみ出した部分を隠す「窓」にして、中の文字を下から出す（18番）。
-   「KOKI」「KANOE」を横に並べて1行にする（inline-block＝横に並ぶ箱） */
+   「KOKI」「KANO」を横に並べて1行にする（inline-block＝横に並ぶ箱） */
 .hero-title .line {
   display: inline-block;
   overflow: hidden;
@@ -303,7 +303,7 @@ html {
 }
 
 .hero-title .line:first-child {
-  margin-right: 0.28em;              /* KOKI と KANOE の間のすき間 */
+  margin-right: 0.28em;              /* KOKI と KANO の間のすき間 */
 }
 
 .hero-title .line > span {
@@ -320,7 +320,7 @@ html {
 
 
 
-/* スマホ（600px 以下）では、名前が入りきらないので「KOKI」「KANOE」を2行にする */
+/* スマホ（600px 以下）では、名前が入りきらないので「KOKI」「KANO」を2行にする */
 @media (max-width: 600px) {
   .hero-title .line {
     display: block;
@@ -1650,17 +1650,6 @@ a.event-name span {
 
   .site-nav a {
     font-size: 12px;
-  }
-
-  /* とても細い画面（374px 以下。例：iPhone SE）では、ロゴとメニューが1行に収まるよう少しだけ詰める */
-  @media (max-width: 374px) {
-    .site-logo {
-      font-size: 14px;
-    }
-
-    .site-nav ul {
-      gap: 8px 12px;
-    }
   }
 
   /* 粒状グラデーションの板は、左右のすき間と角の丸みを小さく */
